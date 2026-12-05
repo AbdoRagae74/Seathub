@@ -1,0 +1,26 @@
+@SeatHub.Api_HostAddress = http://localhost:5137
+
+GET {{SeatHub.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+#Expect : All events returned
+GET {{SeatHub.Api_HostAddress}}/api/events/
+Accept: application/json
+
+###
+#Expect : The event with this id
+GET {{SeatHub.Api_HostAddress}}/api/events/515e8c15-3108-4d4d-8158-ce98d77773b5
+Accept: application/json
+
+###
+#Expecxt : NotFound 
+GET {{SeatHub.Api_HostAddress}}/api/events/515e8c42-bfea-45d6-8f44-f72441f937c8
+Accept: application/json
+
+###
+#Expect : empty 404 respone as it won't go to any endpoint
+GET {{SeatHub.Api_HostAddress}}/api/events/nonGuid
+Accept: application/json
+
+###

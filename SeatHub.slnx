@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SeatHub.Api/SeatHub.Api.csproj" />
+  </Folder>
+</Solution>
