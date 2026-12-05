@@ -1,0 +1,1 @@
+An event ticketing platform with live seat booking. 
